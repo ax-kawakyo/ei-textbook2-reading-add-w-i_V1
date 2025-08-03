@@ -1,0 +1,86 @@
+No	unit	文番号	単語	品詞	意味1(文脈)	意味2(代表義)	意味3(その他)	分類
+1	3A	AG-1	do	v	〜をする			
+2	3A	AG-2	visit	v	〜を訪れる			
+3	3A	AG-6	arrive	v	到着する			
+4	3A	AG-7	meet	v	〜に会う			
+5	3A	AG-8	be	v	〜である			
+6	3A	AG-10	cool	adj	涼しい			
+1	3A	LR1-1	day	n	日			
+2	3A	LR1-1	young	adj	若い			
+3	3A	LR1-1	woman	n	女性			
+4	3A	LR1-2	have	v	（時間を）持つ	(過去形)had		
+5	3A	LR1-2	until	prep	〜まで			
+6	3A	LR1-2	decide	v	〜を決める	(過去形)decided		
+7	3A	LR1-2	buy	v	〜を買う	(過去形)bought		
+8	3A	LR1-2	read	v	〜を読む			
+9	3A	LR1-3	also	adv	〜もまた			
+10	3A	LR1-4	sit	v	座る	(過去形)sat		
+11	3A	LR1-4	comfortable	adj	快適な			
+12	3A	LR1-4	seat	n	席			
+13	3A	LR1-4	start	v	〜を始める	(過去形)started		
+14	3A	LR1-5	while	n	しばらくの間			
+15	3A	LR1-5	man	n	男性			
+16	3A	LR1-6	open	v	〜を開ける	(過去形)opened		
+17	3A	LR1-7	take	v	〜を取る	(過去形)took		
+18	3A	LR1-8	say	v	言う	(過去形)said		
+19	3A	LR1-9	think	v	思う	(過去形)thought		
+20	3A	LR1-11	angry	adj	怒って			
+21	3A	LR1-11	want	v	〜したくない			
+22	3A	LR1-11	cause	v	〜を引き起こす			
+23	3A	LR1-11	scene	n	場面	騒ぎ		
+24	3A	LR1-12	get	v	〜に着く	(過去形)got		
+25	3A	LR1-12	rude	adj	失礼な			
+26	3A	LR1-12	do	v	〜をする			
+27	3A	LR1-13	divide	v	〜を分ける	(過去形)divided		
+28	3A	LR1-13	give	v	〜を渡す	(過去形)gave		
+29	3A	LR1-15	deal	v	〜を扱う			
+30	3A	LR1-16	quickly	adv	素早く			
+31	3A	LR1-16	put	v	〜を置く、しまう	(過去形)put		
+32	3A	LR1-17	finally	adv	ついに			
+33	3A	LR1-17	look	v	（〜を）見る			
+34	3A	LR1-18	see	v	〜を見る	(過去形)saw		
+1	3A	LR1-20	feel	v	〜と感じる	(過去形)felt		
+2	3A	LR1-20	ashamed	adj	恥じて			
+3	3A	LR1-21	completely	adv	完全に			
+4	3A	LR1-21	wrong	adj	間違って			
+5	3A	LR1-22	forget	v	〜を忘れる	(過去形)forgot		
+6	3A	LR1-23	share	v	〜を分け合う	(過去形)shared		
+7	3A	LR1-23	without	prep	〜なしに			
+8	3A	LR1-24	want	v	〜したいと思う			
+9	3A	LR1-24	apologize	v	謝る			
+10	3A	LR1-24	late	adj	遅い、手遅れの			
+11	3A	DL4-1	shall	v	〜しましょうか			
+12	3A	DL4-1	take	v	（注文などを）受ける			
+13	3A	DL4-1	order	n	注文			
+14	3A	DL4-2	have	v	〜をください（注文で）			
+15	3A	DL4-3	would	v	〜はいかがですか			
+16	3A	DL4-4	watermelon	n	スイカ			
+17	3A	DL4-4	juice	n	ジュース			
+18	3A	DL4-5	certainly	adv	かしこまりました			
+1	3A	YC-3	popular	adj	人気のある			
+2	3A	YC-3	name	n	名前			
+3	3A	YC-3	girl	n	女の子			
+4	3A	YC-3	country	n	国			
+5	3A	YC-3	boy	n	男の子			
+6	3A	YC-4	call	v	〜を呼ぶ			
+7	3A	YC-4	want	v	〜したい			
+8	3A	YC-5	take	v	（写真を）撮る			
+9	3A	YC-5	share	v	〜を共有する			
+10	3A	YC-6	take	v	〜を撮る			
+11	3A	YC-7	like	v	〜が好きだ			
+12	3A	YC-7	sport	n	スポーツ			
+13	3A	YC-8	play	v	〜をする			
+14	3A	YC-8	volleyball	n	バレーボール			
+15	3A	YC-8	ice hockey	n	アイスホッケー			
+16	3A	YC-9	swimming	n	水泳			
+17	3A	YC-9	skiing	n	スキー			
+18	3A	YC-10	want	v	〜したいと思う			
+19	3A	YC-10	go	v	行く			
+20	3A	YC-10	beach	n	ビーチ、浜辺			
+21	3A	YC-10	pool	n	プール			
+22	3A	YC-14	live	v	住む			
+23	3A	YC-15	ago	adv	〜前に			
+24	3A	YC-15	come	v	来る	(過去形)came		
+25	3A	YC-16	among	prep	〜の中に（で）			
+26	3A	YC-18	be	v	〜である	(is)		
+27	3A	YC-21	eat	v	〜を食べる			
